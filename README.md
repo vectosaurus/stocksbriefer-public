@@ -12,7 +12,7 @@ StocksBriefer helps you follow Indian stock market news through company announce
 
 Quick previews of selected BSE and NSE company updates, with links to the full summaries and original sources on StocksBriefer.
 
-**Sample digest: [26 November 2026](announcements/2026/2026-11-26.md)** — APL Apollo Tubes, E2E Networks and Dalmia Bharat.
+**Latest digest: [27 November 2026](announcements/2026/2026-11-27.md)**
 
 [GitHub archive](announcements/README.md) · [Full website archive](https://stocksbriefer.com/top-announcements)
 
