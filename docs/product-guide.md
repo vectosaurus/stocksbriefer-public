@@ -14,9 +14,9 @@ Open **Portfolios**, choose **New Portfolio** and give your list a name. Search 
 
 The portfolio screen shows its companies and their last update dates. Use **Add**, **Rename** and **Delete** to manage the list, or remove an individual company. From the portfolio overview, you can choose a default portfolio for your brief.
 
-## 2. Read your daily brief
+## 2. Follow company updates throughout the day
 
-Open **Today's Brief**, select your portfolio and choose a date. The company navigation helps you move between the updates available for that selection.
+Open **Today's Brief** to read company updates refreshed throughout the day. Select a portfolio to focus on its companies, or choose an earlier date to revisit past updates. Use the company navigation to move between the updates in your selection.
 
 [![Complete report summary card with Show more and all footer controls](images/report.png)](images/report.png)
 
@@ -44,7 +44,7 @@ The example rating update can be checked against [ICRA’s published rationale](
 
 ## 4. Find a saved update again
 
-Open **Bookmarks** and use **Search saved** to find an announcement. You can narrow the results by company, category, subcategory, industry or date saved where those filters are available.
+Open **Bookmarks** and use the search box to find a saved update. You can narrow the results by company, category, subcategory, industry or date saved where those filters are available.
 
 [![Complete saved summary card with Show more and all footer controls](images/bookmarks.png)](images/bookmarks.png)
 
@@ -52,7 +52,11 @@ Open the summary or its source, share it, or remove the bookmark when you no lon
 
 ## Read without setting up a portfolio
 
-The public [Top Announcements archive](https://stocksbriefer.com/top-announcements) offers dated editions of selected BSE and NSE company updates. Company pages let you explore a company's announcements and their source links.
+You can start reading before creating a portfolio:
+
+- **[Discover](https://stocksbriefer.com/discover)** — sign in to browse company announcements across the market without setting up a portfolio.
+- **[Top Announcements](https://stocksbriefer.com/top-announcements)** — read public, dated editions of selected BSE and NSE company updates.
+- **[Company pages](https://stocksbriefer.com/companies)** — explore a company's announcement history and original-source links.
 
 Questions? Email [support@stocksbriefer.com](mailto:support@stocksbriefer.com).
 

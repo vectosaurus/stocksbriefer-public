@@ -8,9 +8,9 @@ StocksBriefer helps you follow Indian stock market news through company announce
 
 **[Visit StocksBriefer](https://stocksbriefer.com/)** · [Browse Top Announcements](https://stocksbriefer.com/top-announcements) · **[Product guide with actual screenshots](docs/product-guide.md)** · [Contact](https://stocksbriefer.com/contact)
 
-## Reports — read your daily brief
+## Reports — keep up with your companies
 
-Choose a date and portfolio to read updates from the companies you follow.
+Read updates from the companies you follow, refreshed throughout the day. Choose a portfolio or revisit an earlier date.
 
 ![Example company-news summary cards](artifacts/github-showcase/images/summaries-preview.png)
 
