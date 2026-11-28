@@ -18,13 +18,7 @@ The portfolio screen shows its companies and their last update dates. Use **Add*
 
 Open **Today's Brief**, select your portfolio and choose a date. The company navigation helps you move between the updates available for that selection.
 
-[![Actual report for 17 November 2026 using the demonstration portfolio](images/report.png)](images/report.png)
-
-**Controls, close up**
-
-[![Show more button](images/show-more-control.png)](images/show-more-control.png)
-
-[![Report action bar: bookmark, share and source](images/report-actions.png)](images/report-actions.png)
+[![Complete report summary card with Show more and all footer controls](images/report.png)](images/report.png)
 
 Expand a summary to read its key points.
 
@@ -41,10 +35,6 @@ Open **Discover** to browse company announcements beyond your portfolios. Read a
 
 [![Actual Discover screen with an example company announcement](images/discover.png)](images/discover.png)
 
-**Controls, close up**
-
-[![Discover action bar: bookmark, share, portfolio and source](images/discover-actions.png)](images/discover-actions.png)
-
 Choose an action below the summary:
 
 - <img src="icons/bookmark.svg" width="18" height="18" alt="Bookmark"> **Bookmark** — save the update for later.
@@ -56,11 +46,7 @@ The example rating update can be checked against [ICRA’s published rationale](
 
 Open **Bookmarks** and use **Search saved** to find an announcement. You can narrow the results by company, category, subcategory, industry or date saved where those filters are available.
 
-[![Actual Bookmarks screen filtered to the selected demonstration update](images/bookmarks.png)](images/bookmarks.png)
-
-**Controls, close up**
-
-[![Saved-update action bar: remove bookmark, share, portfolio and source](images/bookmark-actions.png)](images/bookmark-actions.png)
+[![Complete saved summary card with Show more and all footer controls](images/bookmarks.png)](images/bookmarks.png)
 
 Open the summary or its source, share it, or remove the bookmark when you no longer need it. **Clear all filters** returns you to the full saved list.
 
