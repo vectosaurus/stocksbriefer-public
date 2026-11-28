@@ -18,7 +18,12 @@ Open **Today's Brief**, select your portfolio and choose a date. The company nav
 
 ![Actual report for 17 November 2026 using the demonstration portfolio](images/report.png)
 
-Expand a summary to read its key points. Use **Show more** when available, **SOURCE** for the original announcement, the bookmark icon to save the update, or the share action to share it.
+Expand a summary to read its key points.
+
+- **Show more** — read the remaining summary when available.
+- <img src="icons/source.svg" width="18" height="18" alt="Open original announcement"> **SOURCE** — open the original announcement.
+- <img src="icons/bookmark.svg" width="18" height="18" alt="Bookmark"> **Bookmark** — save the update for later.
+- <img src="icons/share.svg" width="18" height="18" alt="Share"> **Share** — share the update.
 
 This example uses HCLTech's [17 November 2026 announcement](https://www.hcltech.com/press-releases/hcltech-and-cohere-partner-build-and-deliver-sovereign-ai). Dates in the screenshots identify the examples being shown.
 
@@ -28,7 +33,10 @@ Open **Discover** to browse company announcements beyond your portfolios. Read a
 
 ![Actual Discover screen with an example company announcement](images/discover.png)
 
-Use the bookmark icon to save an update. Where the portfolio action is available, you can add the company to a portfolio and follow its later announcements.
+Choose an action below the summary:
+
+- <img src="icons/bookmark.svg" width="18" height="18" alt="Bookmark"> **Bookmark** — save the update for later.
+- <img src="icons/portfolio.svg" width="18" height="18" alt="Portfolio"> **Add to portfolio** — where available, add the company to a list and follow its later announcements.
 
 The example rating update can be checked against [ICRA’s published rationale](https://www.icra.in/Rating/GetRationalReportFilePdf?id=147243).
 
