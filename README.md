@@ -6,7 +6,7 @@ StocksBriefer helps you follow Indian stock market news through company announce
 
 **Free to read.** Create an account for Reports, Portfolios, Discover and Bookmarks, or browse the public Top Announcements archive.
 
-**[Visit StocksBriefer](https://stocksbriefer.com/)** · [Browse Top Announcements](https://stocksbriefer.com/top-announcements) · [Contact](https://stocksbriefer.com/contact)
+**[Visit StocksBriefer](https://stocksbriefer.com/)** · [Browse Top Announcements](https://stocksbriefer.com/top-announcements) · **[Product guide with actual screenshots](docs/product-guide.md)** · [Contact](https://stocksbriefer.com/contact)
 
 ## Reports — read your daily brief
 
@@ -22,8 +22,8 @@ Choose a date and portfolio to read updates from the companies you follow.
 - Choose a report date and switch the portfolio you are reading.
 - See the companies and announcements available for that selection.
 - Jump between companies using the report navigation.
-- Expand a summary to read its details, then open the original exchange announcement for the full announcement.
-- Bookmark a announcement to revisit it or use its share action to share a specific update.
+- Expand a summary to read its details, then open the original exchange announcement for the full context.
+- Bookmark an announcement to revisit it or use its share action to share a specific update.
 
 </details>
 
@@ -31,7 +31,7 @@ Choose a date and portfolio to read updates from the companies you follow.
 
 Group companies by sector or research theme, then read a brief for that portfolio.
 
-![Example portfolios grouping companies and their updates](artifacts/github-showcase/images/portfolios-preview.png)
+![Actual portfolio management screen using the Product guide demo list](docs/images/portfolio.png)
 
 <details>
 <summary>Manage portfolios</summary>
@@ -55,7 +55,7 @@ Explore announcements beyond your portfolios. Read a summary, open its source or
 
 - Read company updates and their announcement categories.
 - Expand summaries and open the original announcements.
-- Save a announcement to Bookmarks.
+- Save an announcement to Bookmarks.
 - Add a company to a portfolio when you want to follow its subsequent updates.
 
 </details>
@@ -71,7 +71,7 @@ Save updates while reading and return to them in one place.
 
 - Search saved announcements.
 - Filter by company, category or subcategory, with industry filters where available.
-- Narrow the list by when a announcement was saved.
+- Narrow the list by when an announcement was saved.
 - Reopen the summary and its source, share a saved announcement, or remove a bookmark you no longer need.
 
 </details>
@@ -85,7 +85,7 @@ Open company pages from a brief to explore company announcements and their sourc
 1. Visit [stocksbriefer.com](https://stocksbriefer.com/) and sign up.
 2. Create a portfolio and add companies you follow.
 3. Read your brief, browse Discover and save announcements to Bookmarks.
-4. Open the original announcement whenever you need to check a detail or read the full announcement.
+4. Open the original announcement whenever you need to check a detail or read the full context.
 
 For feedback or questions, email [support@stocksbriefer.com](mailto:support@stocksbriefer.com).
 
