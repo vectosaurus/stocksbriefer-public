@@ -2,24 +2,22 @@
 
 ### Follow the business behind the stock.
 
-StocksBriefer helps readers follow Indian listed-company announcements through concise summaries of public BSE and NSE disclosures, with links to the original filings.
+Follow Indian listed-company announcements with concise summaries of public BSE and NSE disclosures. Open the original filing for the full context.
 
 **[Visit StocksBriefer](https://stocksbriefer.com/)** · [Browse Top Announcements](https://stocksbriefer.com/top-announcements) · [Contact](https://stocksbriefer.com/contact)
 
-## What you can do
+> **About the screenshots:** Public product demonstrations with historical sample announcements and illustrative portfolios. The first image previews summary cards; it is not a signed-in report or today's data.
 
-| Feature | Use it to |
-|---|---|
-| Today's Brief / Reports | Read company updates for a selected date and portfolio. |
-| Portfolios | Organize the companies you follow into groups that match your research. |
-| Discover | Browse company announcements beyond your portfolios. |
-| Bookmarks | Save summaries and find them again when you need them. |
+## Reports — read your daily brief
 
-The images below are screenshots of StocksBriefer's public feature demonstrations. They use historical sample announcements and illustrative portfolio counts, not a user's holdings or today's report. The report section shows a public summary-card preview; it does not reproduce a signed-in report screen.
+Choose a date and portfolio to read updates from the companies you follow.
 
-## Today's Brief — your daily report
+![Public summary-card preview with historical example announcements](artifacts/github-showcase/images/summaries-preview.png)
 
-Bring updates from the companies you follow into one reading view.
+*Public summary-card demonstration. Report date and portfolio controls appear in the signed-in report.*
+
+<details>
+<summary>Report features</summary>
 
 - Choose a report date and switch the portfolio you are reading.
 - See the companies and filings available for that selection.
@@ -27,13 +25,18 @@ Bring updates from the companies you follow into one reading view.
 - Expand a summary to read its details, then open the original exchange filing for the full disclosure.
 - Bookmark a filing to revisit it or use its share action to share a specific update.
 
-![Public summary-card preview with historical example announcements](artifacts/github-showcase/images/summaries-preview.png)
+</details>
 
-*Public summary-card demonstration. Report date and portfolio controls appear in the signed-in report.*
+## Portfolios — follow your own company lists
 
-## Portfolios — organize the companies you follow
+Group companies by sector or research theme, then read a brief for that portfolio.
 
-Create separate groups for a sector, a research theme or the companies you want to keep up with. Read a report scoped to the companies in the selected portfolio.
+![Public portfolio demonstration with illustrative company and update counts](artifacts/github-showcase/images/portfolios-preview.png)
+
+*Illustrative portfolios from the public homepage. Names, counts and companies demonstrate grouping; they are not investment recommendations.*
+
+<details>
+<summary>Manage portfolios</summary>
 
 - Create and name portfolios.
 - Search for companies and add them to a portfolio.
@@ -41,35 +44,43 @@ Create separate groups for a sector, a research theme or the companies you want 
 - Choose a default portfolio for your brief.
 - Rename or delete portfolios as your lists evolve.
 
-![Public portfolio demonstration with illustrative company and update counts](artifacts/github-showcase/images/portfolios-preview.png)
+</details>
 
-*Illustrative portfolios from the public homepage. Names, counts and companies demonstrate grouping; they are not investment recommendations.*
+## Discover — explore more companies
 
-## Discover — look beyond your portfolios
+Explore announcements beyond your portfolios. Read a summary, open its source or add the company to a list.
 
-Browse recent company updates across the wider market. Discover gives you a place to encounter announcements from companies you do not already follow.
+![Public Discover demonstration with historical sample company updates](artifacts/github-showcase/images/discover-preview.png)
+
+*Historical sample content. The sample freshness label illustrates the interface and is not a current update time.*
+
+<details>
+<summary>Discover features</summary>
 
 - Read company updates and their filing categories.
 - Expand summaries and open the original announcements.
 - Save a filing to Bookmarks.
 - Add a company to a portfolio when you want to follow its subsequent updates.
 
-![Public Discover demonstration with historical sample company updates](artifacts/github-showcase/images/discover-preview.png)
+</details>
 
-*Historical sample content. The sample freshness label illustrates the interface and is not a current update time.*
-
-## Bookmarks — keep a research reading list
+## Bookmarks — return to saved filings
 
 Save filings while reading and return to them in one place.
+
+![Public Bookmarks demonstration showing a saved historical summary](artifacts/github-showcase/images/bookmarks-preview.png)
+
+*Public saved-summary demonstration, not a private bookmark collection.*
+
+<details>
+<summary>Find and manage bookmarks</summary>
 
 - Search saved filings.
 - Filter by company, category or subcategory, with industry filters where available.
 - Narrow the list by when a filing was saved.
 - Reopen the summary and its source, share a saved filing, or remove a bookmark you no longer need.
 
-![Public Bookmarks demonstration showing a saved historical summary](artifacts/github-showcase/images/bookmarks-preview.png)
-
-*Public saved-summary demonstration, not a private bookmark collection.*
+</details>
 
 ## Company pages and Top Announcements
 
