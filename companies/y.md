@@ -1,0 +1,30 @@
+# Company pages — Y
+
+Content last updated: 2026-11-29T12:11:55.943767+05:30
+
+[All company groups](README.md)
+
+- [Yaan Enterprises Ltd](https://stocksbriefer.com/companies/yaan-enterprises-538521)
+- [YAASHVI JEWELLERS LIMITED](https://stocksbriefer.com/companies/yaashvi-jewellers-cvs23zjjgq3xl)
+- [YAJUR FIBRES LIMITED](https://stocksbriefer.com/companies/yajur-fibres-cqlv7hslvhqhu)
+- [Yamini Investments Company Ltd](https://stocksbriefer.com/companies/yamini-investments-company-511012)
+- [Yarn Syndicate Ltd](https://stocksbriefer.com/companies/yarn-syndicate-514378)
+- [Yash Chemex Ltd](https://stocksbriefer.com/companies/yash-chemex-539939)
+- [Yash Highvoltage Ltd](https://stocksbriefer.com/companies/yash-highvoltage-544310)
+- [Yash Innoventures Ltd](https://stocksbriefer.com/companies/yash-innoventures-523650)
+- [Yash Management &amp; Satellite Ltd](https://stocksbriefer.com/companies/yash-management-and-satellite-511601)
+- [Yash Trading &amp; Finance Ltd](https://stocksbriefer.com/companies/yash-trading-and-finance-512345)
+- [Yashhtej Industries \(India\) Limited](https://stocksbriefer.com/companies/yashhtej-industries-india-chzsno4trwq5k)
+- [Yasho Industries Ltd](https://stocksbriefer.com/companies/yasho-industries-541167)
+- [Yashraj Containeurs Ltd](https://stocksbriefer.com/companies/yashraj-containeurs-530063)
+- [Yatharth Hospital &amp; Trauma Care Services Ltd](https://stocksbriefer.com/companies/yatharth-hospital-and-trauma-care-services-543950)
+- [Yatra Online Ltd](https://stocksbriefer.com/companies/yatra-online-543992)
+- [Yes Bank Ltd](https://stocksbriefer.com/companies/yes-bank-532648)
+- [YOGI Ltd](https://stocksbriefer.com/companies/yogi-511702)
+- [Yogi Sungwon \(India\) Ltd](https://stocksbriefer.com/companies/yogi-sungwon-india-522209)
+- [York Exports Ltd](https://stocksbriefer.com/companies/york-exports-530675)
+- [Yug Decor Ltd](https://stocksbriefer.com/companies/yug-decor-540550)
+- [Yuken India Ltd\-$](https://stocksbriefer.com/companies/yuken-india-522108)
+- [Yunik Managing Advisors Ltd](https://stocksbriefer.com/companies/yunik-managing-advisors-533149)
+- [Yuranus Infrastructure Ltd](https://stocksbriefer.com/companies/yuranus-infrastructure-536846)
+- [Yuvraaj Hygiene Products Ltd](https://stocksbriefer.com/companies/yuvraaj-hygiene-products-531663)

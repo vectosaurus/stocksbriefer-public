@@ -8,6 +8,10 @@ StocksBriefer helps you follow Indian stock market news through company announce
 
 **[Visit StocksBriefer](https://stocksbriefer.com/)** · [Browse Top Announcements](https://stocksbriefer.com/top-announcements) · **[Product guide with actual screenshots](docs/product-guide.md)** · [Contact](https://stocksbriefer.com/contact)
 
+## Company directory
+
+[Browse company pages](companies/README.md) · [Search companies on StocksBriefer](https://stocksbriefer.com/companies)
+
 ## Top Announcements
 
 Quick previews of selected BSE and NSE company updates, with links to the full summaries and original sources on StocksBriefer.
