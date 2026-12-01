@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [1 December 2026](2026/2026-12-01.md) | Tata Steel Ltd · Vesuvius India Ltd · Foseco India Ltd |
 | [30 November 2026](2026/2026-11-30.md) | Zydus Lifesciences Limited · Siemens Ltd · Morepen Laboratories Ltd |
 | [29 November 2026](2026/2026-11-29.md) | Jindal Drilling And Industries Limited · Srit India Ltd · Capri Global Capital Ltd |
 | [27 November 2026](2026/2026-11-27.md) | Tata Motors Passenger Vehicles Limited · DPSC Limited · Biocon Limited |
