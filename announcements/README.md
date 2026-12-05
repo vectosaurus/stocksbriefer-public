@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [5 December 2026](2026/2026-12-05.md) | Dr Reddys Laboratories Ltd · Compuage Infocom Ltd · KPI Green Energy Limited |
 | [4 December 2026](2026/2026-12-04.md) | IDFC First Bank Ltd · Indian Renewable Energy Development Agency Ltd · TVS Motor Company Ltd |
 | [1 December 2026](2026/2026-12-01.md) | Tata Steel Ltd · Vesuvius India Ltd · Foseco India Ltd |
 | [30 November 2026](2026/2026-11-30.md) | Zydus Lifesciences Limited · Siemens Ltd · Morepen Laboratories Ltd |
