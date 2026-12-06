@@ -1,6 +1,6 @@
 # Company pages — F
 
-Content last updated: 2026-11-29T12:11:55.943767+05:30
+Content last updated: 2026-12-06T08:00:23.589667+05:30
 
 [All company groups](README.md)
 
@@ -54,6 +54,7 @@ Content last updated: 2026-11-29T12:11:55.943767+05:30
 - [FLY\-HI MARITIME TRAVELS LIMITED](https://stocksbriefer.com/companies/fly-hi-maritime-travels-cdhkv6dwddec5)
 - [Focus Business Solution Ltd](https://stocksbriefer.com/companies/focus-business-solution-543312)
 - [Fone4 Communications \(India\) Ltd](https://stocksbriefer.com/companies/fone4-communications-india-543521)
+- [Foodlink F&amp;B Holdings \(India\) Limited](https://stocksbriefer.com/companies/foodlink-f-and-b-holdings-india-cwxddch3s6pd5)
 - [Foods &amp; Inns Ltd](https://stocksbriefer.com/companies/foods-and-inns-507552)
 - [Forbes &amp; Company Ltd\-$](https://stocksbriefer.com/companies/forbes-and-company-502865)
 - [Forbes Precision Tools and Machine Parts Ltd](https://stocksbriefer.com/companies/forbes-precision-tools-and-machine-parts-544186)

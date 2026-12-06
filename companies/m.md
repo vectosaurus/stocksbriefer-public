@@ -1,6 +1,6 @@
 # Company pages — M
 
-Content last updated: 2026-11-29T12:11:55.943767+05:30
+Content last updated: 2026-12-06T08:00:23.589667+05:30
 
 [All company groups](README.md)
 
@@ -47,6 +47,7 @@ Content last updated: 2026-11-29T12:11:55.943767+05:30
 - [Mahamaya Lifesciences Ltd](https://stocksbriefer.com/companies/mahamaya-lifesciences-544611)
 - [Mahamaya Steel Industries Ltd](https://stocksbriefer.com/companies/mahamaya-steel-industries-513554)
 - [Mahan Industries Ltd](https://stocksbriefer.com/companies/mahan-industries-531515)
+- [Mahanadi Coalfields Limited](https://stocksbriefer.com/companies/mahanadi-coalfields-c4olhz6kxpplt)
 - [Mahanagar Gas Ltd](https://stocksbriefer.com/companies/mahanagar-gas-539957)
 - [Mahanagar Telephone Nigam Ltd](https://stocksbriefer.com/companies/mahanagar-telephone-nigam-500108)
 - [MAHARAJA &amp; SPEEDEX INDIA LIMITED](https://stocksbriefer.com/companies/maharaja-and-speedex-india-cvpw2tqvnwvhk)

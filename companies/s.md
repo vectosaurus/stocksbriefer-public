@@ -1,6 +1,6 @@
 # Company pages — S
 
-Content last updated: 2026-11-29T12:11:55.943767+05:30
+Content last updated: 2026-12-06T08:00:23.589667+05:30
 
 [All company groups](README.md)
 
@@ -511,6 +511,7 @@ Content last updated: 2026-11-29T12:11:55.943767+05:30
 - [Spectra Industries Ltd](https://stocksbriefer.com/companies/spectra-industries-513687)
 - [Spectrum Electrical Industries Ltd](https://stocksbriefer.com/companies/spectrum-electrical-industries-544386)
 - [Spectrum Foods Ltd](https://stocksbriefer.com/companies/spectrum-foods-531982)
+- [Spectrum Talent Management Limited](https://stocksbriefer.com/companies/spectrum-talent-management-cclc73yaszwyc)
 - [Speedage Commercials Ltd](https://stocksbriefer.com/companies/speedage-commercials-512291)
 - [SPEL Semiconductor Ltd](https://stocksbriefer.com/companies/spel-semiconductor-517166)
 - [Spencers Retail Ltd](https://stocksbriefer.com/companies/spencers-retail-542337)

@@ -1,6 +1,6 @@
 # Company pages — I
 
-Content last updated: 2026-11-29T12:11:55.943767+05:30
+Content last updated: 2026-12-06T08:00:23.589667+05:30
 
 [All company groups](README.md)
 
@@ -138,6 +138,7 @@ Content last updated: 2026-11-29T12:11:55.943767+05:30
 - [Industrial Investment Trust Ltd](https://stocksbriefer.com/companies/industrial-investment-trust-501295)
 - [Infibeam Avenues Ltd](https://stocksbriefer.com/companies/infibeam-avenues-539807)
 - [Infinity Infoway Ltd](https://stocksbriefer.com/companies/infinity-infoway-544567)
+- [Infinium Pharmachem Limited](https://stocksbriefer.com/companies/infinium-pharmachem-ch75idzfliiln)
 - [Inflame Appliances Ltd](https://stocksbriefer.com/companies/inflame-appliances-541083)
 - [Info Edge \(India\) Ltd](https://stocksbriefer.com/companies/info-edge-india-532777)
 - [Infobeans Technologies Ltd](https://stocksbriefer.com/companies/infobeans-technologies-543644)
