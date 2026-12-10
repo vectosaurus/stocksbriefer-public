@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [10 December 2026](2026/2026-12-10.md) | Signatureglobal \(India\) Ltd · Shirpur Gold Refinery Ltd · Popees Baby Care India Ltd |
 | [9 December 2026](2026/2026-12-09.md) | JSW Infrastructure Limited · HFCL Ltd · Shirpur Gold Refinery Ltd |
 | [8 December 2026](2026/2026-12-08.md) | APL Apollo Tubes Ltd · UPL Ltd · SKY GOLD AND DIAMONDS LIMITED |
 | [7 December 2026](2026/2026-12-07.md) | Fortis Healthcare Ltd · Chemplast Sanmar Ltd · Bajaj Finance Ltd |
