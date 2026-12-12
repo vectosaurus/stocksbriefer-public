@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [12 December 2026](2026/2026-12-12.md) | Max Estates Ltd · Prestige Estates Projects Ltd · Kobo Biotech Ltd-$ |
 | [11 December 2026](2026/2026-12-11.md) | Reliance Industries Ltd · Sun Pharmaceutical Industries Ltd · Patel Engineering Limited |
 | [10 December 2026](2026/2026-12-10.md) | Signatureglobal \(India\) Ltd · Shirpur Gold Refinery Ltd · Popees Baby Care India Ltd |
 | [9 December 2026](2026/2026-12-09.md) | JSW Infrastructure Limited · HFCL Ltd · Shirpur Gold Refinery Ltd |
