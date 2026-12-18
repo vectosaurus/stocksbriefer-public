@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [18 December 2026](2026/2026-12-18.md) | ACC Ltd · Black Box Ltd · Belrise Industries Ltd |
 | [15 December 2026](2026/2026-12-15.md) | Sun Pharmaceutical Industries Ltd · Yatra Online Ltd · Wockhardt Ltd |
 | [13 December 2026](2026/2026-12-13.md) | Jindal Poly Films Limited · Glenmark Pharmaceuticals Ltd · National Fittings Ltd |
 | [12 December 2026](2026/2026-12-12.md) | Max Estates Ltd · Prestige Estates Projects Ltd · Kobo Biotech Ltd-$ |
