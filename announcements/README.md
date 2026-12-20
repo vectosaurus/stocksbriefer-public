@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [20 December 2026](2026/2026-12-20.md) | Zen Technologies Limited · Kairosoft AI Solutions Ltd · BN Agrochem Ltd |
 | [19 December 2026](2026/2026-12-19.md) | Alembic Pharmaceuticals Ltd · Aurobindo Pharma Ltd · LCC Projects Limited |
 | [18 December 2026](2026/2026-12-18.md) | ACC Ltd · Black Box Ltd · Belrise Industries Ltd |
 | [15 December 2026](2026/2026-12-15.md) | Sun Pharmaceutical Industries Ltd · Yatra Online Ltd · Wockhardt Ltd |
