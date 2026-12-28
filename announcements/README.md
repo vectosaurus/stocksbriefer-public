@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [28 December 2026](2026/2026-12-28.md) | Crystal Crop Protection Ltd · Sudeep Pharma Ltd · Premier Explosives Limited |
 | [27 December 2026](2026/2026-12-27.md) | Annu Projects Limited |
 | [23 December 2026](2026/2026-12-23.md) | Bharat Petroleum Corporation Ltd · BLS International Services Ltd · Sambhv Steel Tubes Ltd |
 | [20 December 2026](2026/2026-12-20.md) | Zen Technologies Limited · Kairosoft AI Solutions Ltd · BN Agrochem Ltd |
