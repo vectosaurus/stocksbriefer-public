@@ -16,7 +16,7 @@ StocksBriefer helps you follow Indian stock market news through company announce
 
 Quick previews of selected BSE and NSE company updates, with links to the full summaries and original sources on StocksBriefer.
 
-**Latest digest: [28 December 2026](announcements/2026/2026-12-28.md)**
+**Latest digest: [30 December 2026](announcements/2026/2026-12-30.md)**
 
 [GitHub archive](announcements/README.md) · [Full website archive](https://stocksbriefer.com/top-announcements)
 
