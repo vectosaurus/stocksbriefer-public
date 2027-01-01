@@ -4,6 +4,7 @@ Quick previews of selected BSE and NSE company updates. Each digest links to the
 
 | Edition | Highlights |
 |---|---|
+| [1 January 2027](2027/2027-01-01.md) | Ambuja Cements Ltd · BASF India Ltd · Orient Cement Ltd |
 | [31 December 2026](2026/2026-12-31.md) | NDL Ventures Ltd · Elitecon International Ltd · Lupin Ltd |
 | [30 December 2026](2026/2026-12-30.md) | Yes Bank Ltd · NDL Ventures Ltd · Indian Railway Finance Corporation Limited |
 | [28 December 2026](2026/2026-12-28.md) | Crystal Crop Protection Ltd · Sudeep Pharma Ltd · Premier Explosives Limited |
